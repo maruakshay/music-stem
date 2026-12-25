@@ -1,0 +1,18 @@
+[project]
+name = "stem-engine"
+version = "0.1.0"
+description = "Stem separation, chord and note analysis"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+  "demucs>=4.0.1",
+  "torch>=2.4,<2.9",
+  "torchaudio>=2.4,<2.9",
+  "librosa>=0.10.2",
+  "soundfile>=0.12",
+  "numpy",
+  "scipy",
+  "yt-dlp[default]",
+]
+
+[tool.uv]
+package = false
